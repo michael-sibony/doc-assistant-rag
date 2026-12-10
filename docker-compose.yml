@@ -1,0 +1,52 @@
+# Lancement complet : docker compose up --build, puis http://localhost:4200
+# Les identifiants ci-dessous servent uniquement au poste de développement.
+name: doc-assistant-rag
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: docassistant
+      POSTGRES_USER: docassistant
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-docassistant}
+    volumes:
+      - donnees-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docassistant -d docassistant"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    image: ${IMAGE_BACKEND:-doc-assistant-rag-backend:local}
+    build: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/docassistant
+      DATABASE_USER: docassistant
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-docassistant}
+      # local par défaut : aucune clé, aucun appel externe. Voir le README pour brancher un vrai modèle.
+      LLM_PROVIDER: ${LLM_PROVIDER:-local}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_CHAT_MODEL: ${LLM_CHAT_MODEL:-gpt-4.1-mini}
+      LLM_EMBEDDING_MODEL: ${LLM_EMBEDDING_MODEL:-text-embedding-3-small}
+      LLM_EMBEDDING_DIMENSIONS: ${LLM_EMBEDDING_DIMENSIONS:-384}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    image: ${IMAGE_FRONTEND:-doc-assistant-rag-frontend:local}
+    build: ./frontend
+    ports:
+      - "4200:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  donnees-postgres:
