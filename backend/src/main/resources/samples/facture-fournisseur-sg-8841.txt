@@ -1,0 +1,21 @@
+Facture fournisseur SG-8841 de Scierie Gamma à Menuiserie Exemple
+
+Fournisseur : Scierie Gamma (fournisseur fictif).
+Client : Menuiserie Exemple SARL (entreprise fictive).
+
+Date de la facture : 5 février 2026
+Échéance : 45 jours fin de mois, soit le 31 mars 2026.
+
+Détail de la livraison :
+- Plateaux de chêne massif de 27 mm, qualité menuiserie : 2,4 m³ à 1 150,00 € HT le m³, soit 2 760,00 € HT
+- Panneaux de contreplaqué bouleau de 18 mm : 30 panneaux à 42,00 € HT, soit 1 260,00 € HT
+- Frais de livraison : 90,00 € HT
+
+Total HT : 4 110,00 €
+TVA 20 % : 822,00 €
+Total TTC : 4 932,00 €
+
+Mode de règlement : virement.
+Un escompte de 2 % est accordé pour tout paiement reçu avant le 20 février 2026.
+
+Document fictif créé pour la démonstration.

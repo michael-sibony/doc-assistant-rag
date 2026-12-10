@@ -1,0 +1,20 @@
+Facture F-2026-0157 de Menuiserie Exemple à Boulangerie Beta
+
+Émetteur : Menuiserie Exemple SARL, Lyon (entreprise fictive).
+Client : Boulangerie Beta, Villeurbanne (client fictif).
+
+Date d'émission : 18 mars 2026
+Date d'échéance : 17 avril 2026
+
+Détail des prestations :
+- Remplacement de la porte d'entrée vitrée du magasin : 1 650,00 € HT
+- Dépose et évacuation de l'ancienne porte : 150,00 € HT
+
+Total HT : 1 800,00 €
+TVA 20 % : 360,00 €
+Total TTC : 2 160,00 €
+
+Statut : facture réglée le 9 avril 2026 par virement.
+La pose a été réalisée le 16 mars 2026. La porte est garantie 2 ans, pièces et main-d'œuvre, à compter de la pose.
+
+Document fictif créé pour la démonstration.

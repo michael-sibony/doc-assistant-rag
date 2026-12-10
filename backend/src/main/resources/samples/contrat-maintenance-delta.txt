@@ -1,0 +1,33 @@
+Contrat de maintenance des machines de l'atelier entre Menuiserie Exemple et Delta Services Industriels
+
+Entre Menuiserie Exemple SARL, le client, et Delta Services Industriels SAS, le prestataire. Les deux sociétés sont fictives.
+
+Article 1. Objet
+Le prestataire assure la maintenance préventive et corrective des machines de l'atelier du client : scie à format, raboteuse, toupie et centre d'usinage à commande numérique.
+
+Article 2. Durée
+Le contrat prend effet le 1er janvier 2026 pour une durée de 12 mois. Il est renouvelé par tacite reconduction pour des périodes successives de 12 mois.
+
+Article 3. Résiliation
+Chaque partie peut résilier le contrat par lettre recommandée avec accusé de réception, en respectant un préavis de 3 mois avant la date anniversaire du contrat.
+En cas de manquement grave, la résiliation peut intervenir sans préavis, après une mise en demeure restée sans effet pendant 15 jours.
+
+Article 4. Prix et facturation
+Le prix annuel de la maintenance est de 4 800,00 € HT, facturé chaque trimestre à terme à échoir, soit 1 200,00 € HT par trimestre.
+Les factures de maintenance sont payables à 30 jours.
+Le prix est révisé chaque 1er janvier selon l'évolution de l'indice des prix de production de l'industrie.
+
+Article 5. Délais d'intervention
+En cas de panne bloquante, le prestataire intervient sur site dans un délai de 48 heures ouvrées après le signalement.
+Pour une panne non bloquante, le délai d'intervention est de 5 jours ouvrés.
+Deux visites de maintenance préventive sont prévues chaque année, en avril et en octobre.
+
+Article 6. Pièces détachées
+Les pièces d'usure, comme les courroies, les lames et les filtres, sont comprises dans le prix forfaitaire.
+Les autres pièces sont facturées en plus, sur devis accepté par écrit par le client.
+
+Article 7. Responsabilité
+La responsabilité du prestataire est limitée au montant annuel du contrat, sauf faute lourde.
+
+Fait à Lyon, le 12 décembre 2025.
+Document fictif créé pour la démonstration.

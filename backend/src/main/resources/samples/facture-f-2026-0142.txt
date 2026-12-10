@@ -1,0 +1,25 @@
+Facture F-2026-0142 de Menuiserie Exemple à Cabinet Alpha Conseil
+
+Émetteur : Menuiserie Exemple SARL, atelier de menuiserie à Lyon (entreprise fictive).
+Client : Cabinet Alpha Conseil, Lyon (client fictif).
+
+Date d'émission : 3 mars 2026
+Date d'échéance : 2 avril 2026
+Devis accepté : D-2026-031
+
+Détail des prestations :
+- Fabrication et pose de 4 bibliothèques en chêne massif sur mesure : 2 800,00 € HT
+- Fourniture et pose d'une banque d'accueil en hêtre : 1 200,00 € HT
+- Livraison et installation sur site : 300,00 € HT
+
+Total HT : 4 300,00 €
+TVA 20 % : 860,00 €
+Total TTC : 5 160,00 €
+Acompte versé le 10 février 2026 : 1 500,00 €
+Reste à payer : 3 660,00 €
+
+Conditions de paiement : paiement à 30 jours à compter de la date d'émission, par virement bancaire.
+En cas de retard de paiement, des pénalités au taux annuel de 12 % sont exigibles, ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 €.
+Aucun escompte n'est accordé pour paiement anticipé.
+
+Document fictif créé pour la démonstration.
