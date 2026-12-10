@@ -1,0 +1,60 @@
+[
+  {
+    "question": "Quel est le montant TTC de la facture F-2026-0142 ?",
+    "status": "ANSWERED",
+    "document": "Facture F-2026-0142 de Menuiserie Exemple à Cabinet Alpha Conseil",
+    "contains": "5 160,00 €"
+  },
+  {
+    "question": "Combien reste-t-il à payer sur la facture F-2026-0142 ?",
+    "status": "ANSWERED",
+    "document": "Facture F-2026-0142 de Menuiserie Exemple à Cabinet Alpha Conseil",
+    "contains": "3 660,00 €"
+  },
+  {
+    "question": "La facture F-2026-0157 est-elle réglée ?",
+    "status": "ANSWERED",
+    "document": "Facture F-2026-0157 de Menuiserie Exemple à Boulangerie Beta",
+    "contains": "réglée le 9 avril 2026"
+  },
+  {
+    "question": "Quel est le préavis pour résilier le contrat de maintenance ?",
+    "status": "ANSWERED",
+    "document": "Contrat de maintenance des machines de l'atelier entre Menuiserie Exemple et Delta Services Industriels",
+    "contains": "préavis de 3 mois"
+  },
+  {
+    "question": "Quel est le délai d'intervention en cas de panne bloquante ?",
+    "status": "ANSWERED",
+    "document": "Contrat de maintenance des machines de l'atelier entre Menuiserie Exemple et Delta Services Industriels",
+    "contains": "48 heures"
+  },
+  {
+    "question": "Quel est le nouveau prix annuel de la maintenance ?",
+    "status": "ANSWERED",
+    "document": "Avenant n° 1 au contrat de maintenance entre Menuiserie Exemple et Delta Services Industriels",
+    "contains": "5 400,00 € HT"
+  },
+  {
+    "question": "Quelles pénalités en cas de retard de paiement ?",
+    "status": "ANSWERED",
+    "document": "Facture F-2026-0142 de Menuiserie Exemple à Cabinet Alpha Conseil",
+    "contains": "12 %"
+  },
+  {
+    "question": "Quel escompte propose la Scierie Gamma ?",
+    "status": "ANSWERED",
+    "document": "Facture fournisseur SG-8841 de Scierie Gamma à Menuiserie Exemple",
+    "contains": "2 %"
+  },
+  {
+    "question": "Combien de temps les devis sont-ils valables ?",
+    "status": "ANSWERED",
+    "document": "Conditions générales de vente de Menuiserie Exemple",
+    "contains": "60 jours"
+  },
+  {
+    "question": "Quelle est la recette de la tarte aux pommes ?",
+    "status": "NOT_FOUND"
+  }
+]
