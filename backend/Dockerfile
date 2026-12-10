@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # --- Étape 1 : compilation (Maven + JDK 21) ----------------------------------------------------
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 
 WORKDIR /workspace
 COPY pom.xml ./
