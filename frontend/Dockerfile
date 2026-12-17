@@ -10,7 +10,7 @@ COPY . .
 RUN npx ng build --configuration production
 
 # --- Étape 2 : fichiers statiques servis par nginx, /api relayé vers le backend ---------------
-FROM nginx:1.29-alpine AS runtime
+FROM nginx:1.31-alpine AS runtime
 
 LABEL org.opencontainers.image.title="doc-assistant-rag-frontend" \
       org.opencontainers.image.source="https://github.com/michael-sibony/doc-assistant-rag" \
